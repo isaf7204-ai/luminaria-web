@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luminaria | Arte Literario</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff5fb;
+      color: #333;
+    }
+
+    header {
+      background: #ff5fa2;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    header img {
+      width: 140px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    nav {
+      background: #222;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover { color: #ff5fa2; }
+
+    section { padding: 60px 10%; }
+
+    .bienvenida {
+      text-align: center;
+    }
+
+    .bienvenida h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h3 { margin-bottom: 10px; }
+
+    .card button {
+      background: #ff5fa2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    .card button:hover { background: #e14b8d; }
+
+    .autor {
+      background: #ffe1ef;
+      border-radius: 15px;
+      padding: 40px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    .carrito {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: #ff5fa2;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Reemplaza el src por tu logo -->
+    <img src="logo-luminaria.png" alt="Logo Luminaria">
+    <h1>LUMINARIA</h1>
+    <p>"Lámpara es a mis pies tu palabra, y lumbrera a mi camino." – Salmos 119:105</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#autora">La Autora</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section class="bienvenida" id="inicio">
+    <h2>Bienvenido a mi mundo</h2>
+    <p>
+      Si estás aquí, muy seguramente es porque crees en mí o porque yo confío en ti
+      para darte a conocer mis pensamientos. Pero bueno… eso no importa.
+      Así que acomódate, tómate un tinto y seamos amigos.
+    </p>
+    <br><br>
+    <p>
+      <strong>La artisticidad de la vida</strong> es un conjunto de pensamientos artísticos
+      sobre la forma de ver la vida de la autora Isa Franco.
+    </p>
+  </section>
+
+  <section id="productos">
+    <h2 style="text-align:center; font-family: 'Playfair Display', serif;">Productos digitales</h2>
+
+    <div class="productos">
+      <div class="card">
+        <h3>Ebook – La artisticidad de la vida</h3>
+        <p>Reflexiones poéticas sobre la vida, el alma y la fe.</p>
+        <p><strong>$25.000 COP</strong></p>
+        <button onclick="agregar()">Añadir al carrito</button>
+      </div>
+
+      <div class="card">
+        <h3>Poemario digital</h3>
+        <p>Palabras que sanan y pensamientos que iluminan.</p>
+        <p><strong>$18.000 COP</strong></p>
+        <button onclick="agregar()">Añadir al carrito</button>
+      </div>
+
+      <div class="card">
+        <h3>Cartas literarias</h3>
+        <p>Textos escritos para el corazón.</p>
+        <p><strong>$12.000 COP</strong></p>
+        <button onclick="agregar()">Añadir al carrito</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="autor" id="autora">
+    <h2 style="font-family: 'Playfair Display', serif;">¿Quién es Isa Franco?</h2>
+    <br>
+    <p>
+      Isa Franco es una joven de tan solo 21 años, nada más y nada menos que de la
+      sucursal del cielo. Desde sus 12 años inició escribiendo canciones y poemas
+      para sus familiares, amigos y compañeros de estudio.
+    </p>
+    <br>
+    <p>
+      Aunque no era una chica conocida, las personas que conocían su talento
+      creían en ella. Uno de sus mayores sueños es ser una escritora y poeta
+      nacional e internacional, con miles de ventas por sus libros transformadores
+      y únicos en la historia.
+    </p>
+  </section>
+
+  <footer id="contacto">
+    <p>© 2026 Luminaria Art – Todos los derechos reservados</p>
+    <p>Contacto: luminariaarte@gmail.com</p>
+  </footer>
+
+  <div class="carrito" id="carrito">🛒 Carrito (0)</div>
+
+  <script>
+    let contador = 0;
+    function agregar() {
+      contador++;
+      document.getElementById('carrito').innerText = "🛒 Carrito (" + contador + ")";
+    }
+  </script>
+
+</body>
+</html>
